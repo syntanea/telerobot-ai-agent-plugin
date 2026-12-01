@@ -1,0 +1,45 @@
+{
+  "name": "@telerobot/ai-agent-mcp",
+  "version": "0.1.0",
+  "description": "MCP server wrapping TeleRobot AI Agent REST API (outbound calls for AI assistants)",
+  "type": "module",
+  "bin": {
+    "telerobot-ai-agent-mcp": "./src/index.mjs"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node ./src/index.mjs",
+    "pack:tarball": "npm pack",
+    "worker:dev": "npm --prefix worker run dev",
+    "worker:deploy": "npm --prefix worker run deploy",
+    "worker:typecheck": "npm --prefix worker run typecheck"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "telerobot",
+    "ai-agent",
+    "telephony",
+    "cursor-plugin",
+    "grok-bot"
+  ],
+  "license": "MIT",
+  "homepage": "https://telerobot.pl",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/syntanea/telerobot-ai-agent-plugin.git"
+  },
+  "bugs": {
+    "url": "https://github.com/syntanea/telerobot-ai-agent-plugin/issues"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "zod": "^3.25.76"
+  }
+}

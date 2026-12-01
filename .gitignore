@@ -1,0 +1,63 @@
+# Dependencies & build
+node_modules/
+dist/
+build/
+coverage/
+*.tgz
+.npm/
+.pnpm-store/
+
+# Secrets & local env (keep .env.example)
+.env
+.env.*
+!.env.example
+.dev.vars
+*.pem
+*.key
+secrets/
+credentials*
+
+# Cloudflare / Wrangler local state
+.wrangler/
+**/.wrangler/
+.dev.vars
+worker/.dev.vars
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/
+*.code-workspace
+
+# Logs & temp
+*.log
+logs/
+tmp/
+temp/
+.cache/
+*.sqlite
+*.sqlite-*
+
+# Local AI / agent tooling (NOT the product plugin skill)
+# Keep: .cursor-plugin/  and  skills/  (shipped with the marketplace plugin)
+.cursor/
+.claude/
+.codex/
+.codex-*/
+.hermes/
+.agents/
+.agent/
+.continue/
+.windsurf/
+.composer/
+AGENTS.local.md
+CLAUDE.local.md
+.mcp.json.local
+mcp.local.json
+
+# Test / smoke leftovers
+/output/
+*.out

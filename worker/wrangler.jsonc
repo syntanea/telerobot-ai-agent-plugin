@@ -1,0 +1,31 @@
+/**
+ * TeleRobot AI Agent — remote MCP (Streamable HTTP).
+ * Deploy: npm run deploy  (from worker/)
+ *
+ * After first deploy, attach custom domain mcp.telerobot.pl in the dashboard
+ * (zone already on Cloudflare), set MCP_ALLOWED_HOSTNAMES=mcp.telerobot.pl,
+ * and optionally enable routes below.
+ */
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "telerobot-ai-agent-mcp",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "observability": {
+    "enabled": true,
+    "traces": {
+      "enabled": true
+    }
+  },
+  "vars": {
+    "TELEROBOT_API_BASE": "https://api.telerobot.pl/functions/v1/agent-api",
+    "MCP_ALLOWED_HOSTNAMES": "mcp.telerobot.pl,telerobot-ai-agent-mcp.kontakt-9a9.workers.dev"
+  },
+  // Workers Custom Domain (attached 2026-12-01, OPS-73; zone telerobot.pl in the Syntanea account).
+  "workers_dev": true,
+  "preview_urls": false,
+  "routes": [
+    { "pattern": "mcp.telerobot.pl", "custom_domain": true }
+  ]
+}

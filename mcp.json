@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "telerobot-ai-agent": {
+      "url": "https://mcp.telerobot.pl/mcp",
+      "headers": {
+        "Authorization": "Bearer ${TELEROBOT_API_KEY}",
+        "X-Telerobot-Bot-Id": "${TELEROBOT_BOT_ID}"
+      }
+    }
+  }
+}

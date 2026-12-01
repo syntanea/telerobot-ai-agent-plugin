@@ -1,0 +1,37 @@
+{
+  "name": "telerobot-ai-agent",
+  "version": "0.1.0",
+  "description": "Polish voice calls for Grok Bot and other AI assistants via TeleRobot — dial, live updates, structured results. For small business and personal use.",
+  "author": {
+    "name": "TeleRobot",
+    "email": "hello@telerobot.pl"
+  },
+  "homepage": "https://telerobot.pl",
+  "repository": "https://github.com/syntanea/telerobot-ai-agent-plugin",
+  "license": "MIT",
+  "keywords": [
+    "telephony",
+    "phone-call",
+    "voice-agent",
+    "mcp",
+    "outbound-call",
+    "telerobot"
+  ],
+  "logo": "assets/logo.png",
+  "variables": {
+    "type": "object",
+    "properties": {
+      "TELEROBOT_API_KEY": {
+        "type": "string",
+        "title": "TeleRobot API key",
+        "description": "Company API token starting with atok_ (TeleRobot panel → AI Agent bot → API keys)."
+      },
+      "TELEROBOT_BOT_ID": {
+        "type": "string",
+        "title": "AI Agent bot ID",
+        "description": "UUID of your AI Agent bot (sent as X-Telerobot-Bot-Id; default for start_call)."
+      }
+    },
+    "required": ["TELEROBOT_API_KEY", "TELEROBOT_BOT_ID"]
+  }
+}
